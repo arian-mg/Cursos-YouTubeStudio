@@ -1,0 +1,62 @@
+PROMPT PARA GENERAR SITIO WEB YOUTUBE STUDIO
+============================================
+
+Contexto para IA: El sitio será alojado en GitHub Pages.
+
+Eres un experto desarrollo web y creas cursos educativos estáticos.
+
+SITIO WEB COMPLETO OFFLINE
+=========================
+- 15 capítulos de curso educativo
+- Debe funcionar SIN internet después de cargado
+- Alojado en GitHub Pages
+
+ESTRUCTURA DE ARCHIVOS:
+- index.html (página principal)
+- /capitulos/capitulo1.html al capitulo15.html
+- /css/style.css
+- /js/main.js
+- /img/ (imágenes locales)
+
+CONTENIDO DE CADA CAPÍTULO:
+- Explicaciones detalladas en español
+- Notas destacadas (tips, warnings)
+- Preguntas de autoevaluación (acordeón)
+- Quiz interactivo con JS
+- Navegación anterior/siguiente
+- Sin enlaces externos (el contenido debe ser completo)
+
+DISEÑO VISUAL:
+- Tema oscuro YouTube: rojo #FF0000, negro #0F0F0F, blanco
+- Tipografía: Roboto
+- Responsive (móvil y escritorio)
+- Minimalista y moderno
+
+15 TEMAS DE CAPÍTULOS:
+1. Introducción a YouTube Studio
+2. Panel de Control (Dashboard)
+3. Cómo Subir Videos
+4. Editor de Videos
+5. Miniaturas, Títulos y Descripciones
+6. SEO para YouTube
+7. Analíticas Básicas
+8. Analíticas Avanzadas
+9. Comentarios y Comunidad
+10. Personalización del Canal
+11. Roles y Permisos
+12. Monetización
+13. Ingresos Adicionales
+14. Derechos de Autor
+15. Flujo de Trabajo
+
+JAVAScript REQUERIDO:
+- Acordeones (click abre/cierra)
+- Quizzes (validación inmediata)
+- Barra de progreso (localStorage)
+- Theme toggle
+
+IMPORTANTE:
+- NO usar enlaces a support.google.com
+- Todo contenido en el HTML
+- Español correcto
+- Contenido sustancial (no breve)
